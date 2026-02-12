@@ -1,5 +1,43 @@
-# 💫 About Me:
-👋 Hi, I'm Anjith Saju<br><br>I'm a passionate Full Stack Developer focused on building seamless, scalable, and user-centric digital experiences.<br><br>What started as curiosity about how the web works has grown into hands-on experience across frontend, backend, and mobile development. I enjoy turning ideas into functional, polished products that balance performance, clean architecture, and great user experience.<br><br>visit my website to know more:-https://anjithsaju.vercel.app/
+<h1>💫 About Me</h1>
+
+<p>👋 Hi, I'm <strong>Anjith Saju</strong></p>
+
+<p>
+I'm a passionate <strong>Full Stack Developer</strong> focused on building seamless,
+scalable, and user-centric digital experiences.
+</p>
+
+<p>
+What started as curiosity about how the web works has grown into hands-on experience
+across frontend, backend, and mobile development. I enjoy turning ideas into functional,
+polished products that balance performance, clean architecture, and great user experience.
+</p>
+
+<p>
+🌐 Visit my website to know more:<br>
+<a href="https://anjithsaju.vercel.app/" target="_blank">
+  https://anjithsaju.vercel.app/
+</a>
+</p>
+
+<hr>
+
+<h2>🚀 Notable Works</h2>
+
+<p>
+🔹 <strong>Baakipinnetharam</strong> (Expense Tracker App)<br>
+<a href="https://baakipinnetharam.vercel.app/" target="_blank">
+  https://baakipinnetharam.vercel.app/
+</a>
+</p>
+
+<p>
+🔹 <strong>Theia</strong> (Smart neckband for visually impaired individuals to identify Indian currency)<br>
+<a href="https://theia-pied.vercel.app/" target="_blank">
+  https://theia-pied.vercel.app/
+</a>
+</p>
+
 
 
 ## 🌐 Socials:
